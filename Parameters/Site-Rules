@@ -4388,6 +4388,7 @@
       "domain": "t.co",
       "keep": [],
       "strip": [
+        "a",
         "cn",
         "s",
         "src",
@@ -4504,6 +4505,7 @@
       "domain": "twitter.com",
       "keep": [],
       "strip": [
+        "a",
         "cn",
         "s",
         "src",
@@ -4566,6 +4568,7 @@
       "domain": "x.com",
       "keep": [],
       "strip": [
+        "a",
         "cn",
         "s",
         "src",

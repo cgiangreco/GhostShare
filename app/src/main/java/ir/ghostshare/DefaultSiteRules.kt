@@ -40,7 +40,7 @@ object DefaultSiteRules {
     private val R37 = SiteRule(strip = setOf("dlsi", "nd", "pi", "pt", "referral", "si", "sp_cid"))
     private val R38 = SiteRule(strip = setOf("nd", "pi", "pt", "si"))
     private val R39 = SiteRule(strip = setOf("snr"))
-    private val R40 = SiteRule(strip = setOf("cn", "s", "src", "t"))
+    private val R40 = SiteRule(strip = setOf("a", "cn", "s", "src", "t"))
     private val R41 = SiteRule(strip = setOf("adgroup", "afid", "cpng", "device", "dfa", "fndsrc", "lid", "lnm", "network", "ref", "targetid"))
     private val R42 = SiteRule(strip = setOf("sr_share"))
     private val R43 = SiteRule(strip = setOf("cmp", "intcmp"))

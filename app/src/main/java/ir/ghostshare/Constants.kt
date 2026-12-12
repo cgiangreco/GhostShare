@@ -17,7 +17,7 @@ object Constants {
     const val EXTRA_CONFIG = "config"
     const val GLOBAL_SETTING_KEY = "ghostshare_config"
     const val PREF_DEFAULTS_VERSION = "defaults_version"
-    const val DEFAULTS_VERSION = 3
+    const val DEFAULTS_VERSION = 4
     const val APP_PACKAGE = "io.github.bs1388.ghostshare"
     const val CONTROL_PERMISSION = "io.github.bs1388.ghostshare.permission.CONTROL"
 
